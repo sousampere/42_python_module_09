@@ -21,7 +21,7 @@ class SpaceStation(BaseModel):
     notes: Optional[str] = Field(default=None, max_length=200)
 
 
-if __name__ == "__main__":
+def main() -> None:
     # Space station init
     iss = SpaceStation(
         station_id="ISS001",
@@ -59,3 +59,9 @@ if __name__ == "__main__":
     except Exception as e:
         print('Expected validation error:')
         print(e.errors()[0]['msg'])
+
+    return None
+
+
+if __name__ == "__main__":
+    main()

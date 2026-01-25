@@ -50,7 +50,7 @@ class AlienContact(BaseModel):
         return self
 
 
-def main():
+def main() -> None:
     print('Alien Contact Log Validation')
     print('======================================')
     try:
@@ -91,6 +91,7 @@ def main():
         )
     except Exception as e:
         print(f'{e.errors()[0]['msg']}')
+    return None
 
 
 if __name__ == '__main__':
