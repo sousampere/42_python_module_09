@@ -1,4 +1,5 @@
 #!/usr/bin/python3
+
 try:
     from pydantic import BaseModel, Field
     from datetime import datetime
